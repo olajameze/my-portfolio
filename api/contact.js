@@ -156,7 +156,7 @@ export default async function handler(req, res) {
           <p><b>Business details:</b> ${safeBusinessInfo || "Not provided"}</p>
           <p><b>Current website:</b> ${safeWebsite || "Not provided"}</p>
           <p><b>Colours or visual references:</b> ${safeBrandColors || "Not provided"}</p>
-          <p><b>Service tier:</b> ${safeTier || "Not selected"}</p>
+          <p><b>Service:</b> ${safeTier || "Not selected"}</p>
           <p><b>Project details:</b><br>${safeMessage}</p>
           <p><b>Images attached:</b> ${validatedAttachments.attachments.length}</p>
         `,

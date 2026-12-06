@@ -941,23 +941,6 @@ body.site-page {
   transform: translateY(-3px);
 }
 
-#pricing .grid > div:nth-child(2) {
-  border-color: #245fe5;
-  color: #ffffff;
-  background: #1746a4;
-  box-shadow: 0 12px 30px rgba(21, 34, 56, 0.12);
-}
-
-#pricing .grid > div:nth-child(2) h3,
-#pricing .grid > div:nth-child(2) .text-blue-100,
-#pricing .grid > div:nth-child(2) .text-blue-50 {
-  color: #ffffff;
-}
-
-#pricing .grid > div:nth-child(2) > .absolute {
-  color: #162c4e;
-}
-
 #pricing .grid > div h3 {
   margin: 0 0 8px;
   font-size: 0.75rem;

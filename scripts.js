@@ -82,33 +82,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const defaultButtonText = button ? button.innerText : "Send Project Request";
   let isProcessing = false;
 
-// Map tiers to Stripe payment links
-const depositLinks = {
-    "Starter Website": "https://buy.stripe.com/28E4gy42Sgtp4Pi8vK5Vu00",
-    "Web App": "https://buy.stripe.com/00w28q1UK0urgy0bHW5Vu01",
-    "Advanced Systems": "https://buy.stripe.com/bJedR8gPE0ur81u8vK5Vu02"
-};
-
-// Deposit amounts for display
-const depositAmounts = {
-    "Starter Website": "£200",
-    "Web App": "£340",
-    "Advanced Systems": "£500"
-};
-
-  if (tierSelect && button) {
-    tierSelect.addEventListener("change", function() {
-        if (successMessage) successMessage.classList.add("hidden");
-        const selected = this.value;
-        const newText = selected && depositLinks[selected] 
-            ? `Send Request & Pay Deposit (${depositAmounts[selected]})`
-            : defaultButtonText;
-        
-        if (btnText) btnText.innerText = newText;
-        else button.innerText = newText;
-    });
-  }
-
   const validateImages = (files) => {
     if (files.length > maxImageCount) return `Choose no more than ${maxImageCount} images.`;
     if (files.some((file) => !["image/jpeg", "image/png"].includes(file.type))) {
@@ -245,20 +218,12 @@ const depositAmounts = {
         
         if (successMessage) successMessage.classList.remove("hidden");
 
-        if (serviceTier && depositLinks[serviceTier]) {
-            // Redirect to Stripe checkout after a successful form submission
-            setTimeout(() => {
-                isProcessing = false; // Release guard before redirect
-                window.location.href = depositLinks[serviceTier];
-            }, 1500);
-        } else {
-            setTimeout(() => {
-              if (btnText) btnText.innerText = defaultButtonText;
-              button.disabled = false;
-              isProcessing = false;
-              if (progressBar) progressBar.style.width = "0%";
-            }, 2000);
-        }
+        setTimeout(() => {
+          if (btnText) btnText.innerText = defaultButtonText;
+          button.disabled = false;
+          isProcessing = false;
+          if (progressBar) progressBar.style.width = "0%";
+        }, 2000);
       } else {
         throw new Error("Submission failed");
       }

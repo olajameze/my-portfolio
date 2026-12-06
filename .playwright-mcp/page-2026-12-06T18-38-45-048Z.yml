@@ -1,0 +1,332 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "James Gomez Home" [ref=f3e4] [cursor=pointer]:
+        - /url: "#hero"
+        - img "JGDev logo" [ref=f3e5]
+      - button "Toggle menu" [ref=f3e6] [cursor=pointer]
+  - main [ref=f3e9]:
+    - generic [ref=f3e11]:
+      - generic [ref=f3e12]:
+        - generic [ref=f3e13]: Available for new projects
+        - heading "Professional websites for local businesses." [level=1] [ref=f3e17]
+        - paragraph [ref=f3e18]: I build clear, mobile-friendly websites that explain your services and make it easier for customers to get in touch.
+        - generic [ref=f3e19]:
+          - link "Discuss your website" [ref=f3e20] [cursor=pointer]:
+            - /url: "#contact"
+          - link "View my work" [ref=f3e23] [cursor=pointer]:
+            - /url: "#projects"
+      - link "Explore selected projects, including PestTrace" [ref=f3e24] [cursor=pointer]:
+        - /url: "#projects"
+        - img "PestTrace platform website preview" [ref=f3e25]
+        - generic [ref=f3e26]:
+          - generic [ref=f3e27]: PestTrace
+          - generic [ref=f3e28]: Launched
+    - generic [ref=f3e30]:
+      - generic [ref=f3e31]:
+        - heading "Selected work" [level=2] [ref=f3e32]
+        - paragraph [ref=f3e33]: A selection of websites and digital projects, with the needs behind each one and what I built.
+      - generic [ref=f3e35]:
+        - article [ref=f3e36]:
+          - img "Weathers Pest Solutions dashboard showing pest control services and pricing" [ref=f3e38]
+          - generic [ref=f3e39]:
+            - heading "Weathers Pest Solution" [level=3] [ref=f3e40]
+            - generic [ref=f3e41]:
+              - generic [ref=f3e42]:
+                - heading "The Problem" [level=4] [ref=f3e43]
+                - paragraph [ref=f3e44]: Client had no online presence, limiting their ability to attract new customers and establish credibility. They needed a professional website to showcase their services.
+              - generic [ref=f3e45]:
+                - heading "The Solution" [level=4] [ref=f3e46]
+                - paragraph [ref=f3e47]: Built a business website with service pages, contact forms, and search-engine optimisation to help customers find and contact the business.
+            - generic [ref=f3e48]:
+              - generic [ref=f3e49]:
+                - generic [ref=f3e50]: HTML5
+                - generic [ref=f3e51]: CSS3
+                - generic [ref=f3e52]: JavaScript
+                - generic [ref=f3e53]: React
+                - generic [ref=f3e54]: Next.Js
+              - link "Visit Website" [ref=f3e56] [cursor=pointer]:
+                - /url: https://weatherspestsolutions.co.uk/
+        - article [ref=f3e59]:
+          - img "Ojii Umoja platform homepage showcasing Black-owned businesses and community resources" [ref=f3e61]
+          - generic [ref=f3e62]:
+            - heading "Ojii Umoja" [level=3] [ref=f3e63]
+            - generic [ref=f3e64]:
+              - generic [ref=f3e65]:
+                - heading "The Problem" [level=4] [ref=f3e66]
+                - paragraph [ref=f3e67]: Black communities lack a centralized, culturally relevant platform to discover trusted businesses and services. Existing directories are fragmented.
+              - generic [ref=f3e68]:
+                - heading "The Solution" [level=4] [ref=f3e69]
+                - paragraph [ref=f3e70]: A full-stack platform for cultural services, with advanced search, recommendations, and forums.
+            - generic [ref=f3e71]:
+              - generic [ref=f3e72]:
+                - generic [ref=f3e73]: Next.js
+                - generic [ref=f3e74]: TypeScript
+                - generic [ref=f3e75]: React
+                - generic [ref=f3e76]: Tailwind CSS
+              - link "Visit Website" [ref=f3e78] [cursor=pointer]:
+                - /url: https://www.ojiiumoja.com/
+        - article [ref=f3e81]:
+          - generic [ref=f3e82]:
+            - img "PestTrace SaaS platform for pest control management" [ref=f3e83]
+            - generic [ref=f3e84]: Launched
+          - generic [ref=f3e85]:
+            - heading "PestTrace" [level=3] [ref=f3e86]
+            - generic [ref=f3e87]:
+              - generic [ref=f3e88]:
+                - heading "The Problem" [level=4] [ref=f3e89]
+                - paragraph [ref=f3e90]: Pest control businesses struggle with fragmented management systems, making technician tracking and reporting difficult.
+              - generic [ref=f3e91]:
+                - heading "The Solution" [level=4] [ref=f3e92]
+                - paragraph [ref=f3e93]: A SaaS platform that brings pest-control operations together, with automated scheduling and digital audit trails.
+            - generic [ref=f3e94]:
+              - generic [ref=f3e95]:
+                - generic [ref=f3e96]: Next.js
+                - generic [ref=f3e97]: TypeScript
+                - generic [ref=f3e98]: Tailwind CSS
+                - generic [ref=f3e99]: SaaS
+              - link "View Landing Page" [ref=f3e101] [cursor=pointer]:
+                - /url: https://www.pesttrace.com/
+        - article [ref=f3e104]:
+          - img "Breazy Productions cinematic videography marketing site with hero video and featured projects" [ref=f3e106]
+          - generic [ref=f3e107]:
+            - heading "Breazy Productions" [level=3] [ref=f3e108]
+            - generic [ref=f3e109]:
+              - generic [ref=f3e110]:
+                - heading "The Problem" [level=4] [ref=f3e111]
+                - paragraph [ref=f3e112]: "The client needed a premium first impression online: a portfolio that sells weddings, commercial, and documentary work while building trust before the first call."
+              - generic [ref=f3e113]:
+                - heading "The Solution" [level=4] [ref=f3e114]
+                - paragraph [ref=f3e115]: The site features a cinematic homepage, project highlights, services, client testimonials, and a book-now flow, arranged so visitors can find key information quickly.
+            - generic [ref=f3e116]:
+              - generic [ref=f3e117]:
+                - generic [ref=f3e118]: HTML5
+                - generic [ref=f3e119]: CSS3
+                - generic [ref=f3e120]: JavaScript
+                - generic [ref=f3e121]: Tailwind CSS
+              - link "Visit Website" [ref=f3e123] [cursor=pointer]:
+                - /url: https://jordans-e-website.vercel.app/index.html
+    - generic [ref=f3e127]:
+      - generic [ref=f3e128]:
+        - heading "What clients say" [level=2] [ref=f3e129]
+        - paragraph [ref=f3e130]: A few words from people I've worked with.
+      - generic [ref=f3e131]:
+        - region [ref=f3e132]:
+          - generic "1 of 2" [ref=f3e133]:
+            - blockquote [ref=f3e134]: "\"Working with James completely transformed our business operations. He designed a beautiful, highly functional theme that gave us a professional online presence. Not only did our web traffic increase immediately, but his ongoing maintenance keeps everything running smoothly so we can focus on our clients without worrying about tech issues.\""
+            - paragraph [ref=f3e135]:
+              - img "Weathers Pest Solutions logo" [ref=f3e136]
+              - generic [ref=f3e137]: Management Team, Weathers Pest Solutions
+          - generic [aria-hidden]:
+            - blockquote: "\"As a specialized SaaS platform, we needed a front-end developer who understood performance and user experience. James delivered a pristine interface that our users love. His attention to detail and ongoing technical maintenance ensure our systems remain optimal, robust, and highly reliable.\""
+            - paragraph:
+              - generic: Product Team, PestTrace
+        - generic [ref=f3e138]:
+          - button "Previous testimonial" [ref=f3e139] [cursor=pointer]
+          - generic [ref=f3e142]:
+            - button "Go to testimonial 1" [ref=f3e143] [cursor=pointer]
+            - button "Go to testimonial 2" [ref=f3e144] [cursor=pointer]
+          - button "Next testimonial" [ref=f3e145] [cursor=pointer]
+    - generic [ref=f3e149]:
+      - generic [ref=f3e150]:
+        - heading "Web development services" [level=2] [ref=f3e151]
+        - paragraph [ref=f3e152]: From a new business website to improvements on an existing one, here's how I can help.
+      - generic [ref=f3e153]:
+        - generic [ref=f3e154]:
+          - heading "Business Website Development" [level=3] [ref=f3e158]
+          - paragraph [ref=f3e159]: Professional websites that show customers what your business does and make it easy for them to get in touch.
+          - paragraph [ref=f3e160]: Starting from £500
+        - generic [ref=f3e161]:
+          - heading "Website Redesign" [level=3] [ref=f3e165]
+          - paragraph [ref=f3e166]: Improve an existing website with clearer layouts, better mobile usability and a more consistent design.
+          - paragraph [ref=f3e167]: Starting from £350
+        - generic [ref=f3e168]:
+          - heading "Website Management - Basic" [level=3] [ref=f3e172]
+          - paragraph [ref=f3e173]: Routine website checks, updates, backups and up to 30 minutes of minor content changes per month, with email support during normal working hours.
+          - paragraph [ref=f3e174]: £25/month
+        - generic [ref=f3e175]:
+          - heading "Custom Web Development" [level=3] [ref=f3e179]
+          - paragraph [ref=f3e180]: Custom features and web applications built around agreed project requirements.
+          - paragraph [ref=f3e181]: Individually quoted
+    - generic [ref=f3e185]:
+      - heading "About Me" [level=2] [ref=f3e186]
+      - paragraph [ref=f3e187]: I'm James, a front-end developer who works with businesses to turn ideas into websites and digital products. I bring design and development together.
+      - generic [ref=f3e188]:
+        - generic [ref=f3e190]:
+          - heading "Built with care" [level=3] [ref=f3e191]
+          - paragraph [ref=f3e192]: I write code with speed and scalability in mind.
+        - generic [ref=f3e194]:
+          - heading "Easy to use" [level=3] [ref=f3e195]
+          - paragraph [ref=f3e196]: I design interfaces for people, with accessibility in mind.
+        - generic [ref=f3e198]:
+          - heading "Made for your business" [level=3] [ref=f3e199]
+          - paragraph [ref=f3e200]: I build solutions around your company's goals.
+    - generic [ref=f3e202]:
+      - generic [ref=f3e203]:
+        - heading "Pricing" [level=2] [ref=f3e204]
+        - paragraph [ref=f3e205]: Clear starting prices and payment stages, agreed in writing before work begins.
+      - paragraph [ref=f3e207]: The final price is agreed in your quotation. Deposits are calculated from that agreed project price, not the advertised starting price. Hosting, domain and other third-party costs will be explained separately.
+      - generic [ref=f3e208]:
+        - generic [ref=f3e209]:
+          - heading "Business Website" [level=3] [ref=f3e210]
+          - generic [ref=f3e211]:
+            - text: £500
+            - generic [ref=f3e212]: starting price
+          - paragraph [ref=f3e213]: Up to five agreed pages, responsive design, a contact or quotation form, basic SEO setup and website launch.
+          - generic [ref=f3e214]:
+            - paragraph [ref=f3e215]: Payment stages
+            - list [ref=f3e216]:
+              - listitem [ref=f3e217]:
+                - strong [ref=f3e218]: 30%
+                - text: booking deposit
+              - listitem [ref=f3e219]:
+                - strong [ref=f3e220]: 40%
+                - text: after design approval
+              - listitem [ref=f3e221]:
+                - strong [ref=f3e222]: 30%
+                - text: before website launch
+            - paragraph [ref=f3e223]: "Example at £500: £150 / £200 / £150."
+        - generic [ref=f3e224]:
+          - heading "Website Redesign" [level=3] [ref=f3e225]
+          - generic [ref=f3e226]:
+            - text: £350
+            - generic [ref=f3e227]: starting price
+          - paragraph [ref=f3e228]: The final price depends on the size of the existing website and the redesign work required.
+          - generic [ref=f3e229]:
+            - paragraph [ref=f3e230]: Payment stages
+            - list [ref=f3e231]:
+              - listitem [ref=f3e232]:
+                - strong [ref=f3e233]: 30%
+                - text: booking deposit
+              - listitem [ref=f3e234]:
+                - strong [ref=f3e235]: 40%
+                - text: after design approval
+              - listitem [ref=f3e236]:
+                - strong [ref=f3e237]: 30%
+                - text: before completion
+            - paragraph [ref=f3e238]: "Example at £350: £105 / £140 / £105."
+        - generic [ref=f3e239]:
+          - heading "Website Management" [level=3] [ref=f3e240]
+          - generic [ref=f3e241]: £25 / month
+          - paragraph [ref=f3e242]: Ongoing website assistance. The first monthly payment is due in advance. There is no separate booking deposit.
+          - generic [ref=f3e243]:
+            - paragraph [ref=f3e244]: Before work begins
+            - paragraph [ref=f3e245]: Monthly service limits, included scope and any additional costs are agreed in writing. This package does not imply unlimited revisions or support.
+        - generic [ref=f3e246]:
+          - heading "Custom Web Development" [level=3] [ref=f3e247]
+          - generic [ref=f3e248]: Individually quoted
+          - paragraph [ref=f3e249]: Priced according to project requirements, technical scope and agreed milestones.
+          - generic [ref=f3e250]:
+            - paragraph [ref=f3e251]: Starting payment structure
+            - list [ref=f3e252]:
+              - listitem [ref=f3e253]:
+                - strong [ref=f3e254]: 30%
+                - text: booking deposit
+              - listitem [ref=f3e255]:
+                - strong [ref=f3e256]: 40%
+                - text: at an agreed milestone
+              - listitem [ref=f3e257]:
+                - strong [ref=f3e258]: 30%
+                - text: before final delivery
+            - paragraph [ref=f3e259]: Stages for larger projects must be agreed in writing.
+      - paragraph [ref=f3e260]: Every project is quoted individually before work starts. The quotation will clearly state the scope included, exclusions, revision limits and payment dates. Any hosting, domain or third-party costs will be explained separately. No payment is requested immediately after an initial enquiry.
+    - generic [ref=f3e263]:
+      - generic [ref=f3e264]:
+        - heading "Tell me about your project." [level=2] [ref=f3e265]
+        - paragraph [ref=f3e266]: Share a few details using the form, and we'll schedule a quick chat to see if we're a good fit.
+        - generic [ref=f3e267]:
+          - heading "Fast Response" [level=3] [ref=f3e268]
+          - paragraph [ref=f3e271]: I usually respond within 24-48 hours.
+        - generic [ref=f3e272]:
+          - generic [ref=f3e276]:
+            - paragraph [ref=f3e277]: Email
+            - paragraph [ref=f3e278]: olajameze.jg@googlemail.com
+          - generic [ref=f3e283]:
+            - paragraph [ref=f3e284]: Location
+            - paragraph [ref=f3e285]: UK (Remote worldwide)
+      - generic [ref=f3e287]:
+        - generic [ref=f3e288]: Website (leave blank)
+        - textbox "Website (leave blank)"
+        - generic [ref=f3e289]:
+          - generic [ref=f3e290]: Full Name
+          - textbox "Full Name" [ref=f3e291]:
+            - /placeholder: Your name
+        - generic [ref=f3e292]:
+          - generic [ref=f3e293]: Email Address
+          - textbox "Email Address" [ref=f3e294]:
+            - /placeholder: you@company.com
+        - generic [ref=f3e295]:
+          - generic [ref=f3e296]: Service Tier
+          - combobox "Service Tier" [ref=f3e297]:
+            - option "Select your package" [disabled] [selected]
+            - option "Business Website (starting from £500)"
+            - option "Website Redesign (starting from £350)"
+            - option "Website Management (starting from £25/month)"
+            - option "Custom Web Development (individually quoted)"
+        - generic [ref=f3e298]:
+          - generic [ref=f3e299]: What do you need built?
+          - textbox "What do you need built?" [ref=f3e300]:
+            - /placeholder: Tell me what you need, who it's for, and any goals, timeline, or budget...
+        - generic [ref=f3e301]:
+          - generic [ref=f3e302]: Business name (optional)
+          - textbox "Business name (optional)" [ref=f3e303]:
+            - /placeholder: Your business or organisation
+        - generic [ref=f3e304]:
+          - generic [ref=f3e305]: What does your business do? (optional)
+          - textbox "What does your business do? (optional)" [ref=f3e306]:
+            - /placeholder: A short description of your business, services, or customers
+        - generic [ref=f3e307]:
+          - generic [ref=f3e308]: Current website (optional)
+          - textbox "Current website (optional)" [ref=f3e309]:
+            - /placeholder: https://example.com
+        - generic [ref=f3e310]:
+          - generic [ref=f3e311]: Colours or visual references (optional)
+          - textbox "Colours or visual references (optional)" [ref=f3e312]:
+            - /placeholder: Share colours, links, or examples you'd like me to consider
+        - generic [ref=f3e313]:
+          - generic [ref=f3e314]: Images you'd like to use (optional)
+          - paragraph [ref=f3e315]:
+            - text: Choose up to 5 JPEG or PNG images (3 MB combined). Images are attached to your project request email and aren't stored separately on this site. To send more, email
+            - link "olajameze.jg@googlemail.com" [ref=f3e316] [cursor=pointer]:
+              - /url: mailto:olajameze.jg@googlemail.com
+            - text: after submitting.
+          - button "Images you'd like to use (optional)" [ref=f3e317]
+          - paragraph [ref=f3e318]: No images selected.
+        - button "Send Project Request" [ref=f3e320] [cursor=pointer]
+  - contentinfo [ref=f3e322]:
+    - generic [ref=f3e323]:
+      - generic [ref=f3e324]:
+        - generic [ref=f3e325]:
+          - link "JGDev home" [ref=f3e326] [cursor=pointer]:
+            - /url: "#hero"
+            - img "JGDev, web development and solutions" [ref=f3e327]
+          - paragraph [ref=f3e328]: Freelance front-end developer building business websites and web applications.
+        - navigation "Footer navigation" [ref=f3e329]:
+          - heading "Explore" [level=2] [ref=f3e330]
+          - list [ref=f3e331]:
+            - listitem [ref=f3e332]:
+              - link "Projects" [ref=f3e333] [cursor=pointer]:
+                - /url: "#projects"
+            - listitem [ref=f3e334]:
+              - link "Services" [ref=f3e335] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=f3e336]:
+              - link "About" [ref=f3e337] [cursor=pointer]:
+                - /url: "#about"
+            - listitem [ref=f3e338]:
+              - link "Pricing" [ref=f3e339] [cursor=pointer]:
+                - /url: "#pricing"
+        - generic [ref=f3e340]:
+          - heading "Have a project in mind?" [level=2] [ref=f3e341]
+          - paragraph [ref=f3e342]: Tell me what you're looking to build.
+          - link "olajameze.jg@googlemail.com" [ref=f3e343] [cursor=pointer]:
+            - /url: mailto:olajameze.jg@googlemail.com
+          - link "Start a project" [ref=f3e344] [cursor=pointer]:
+            - /url: "#contact"
+      - generic [ref=f3e348]:
+        - paragraph [ref=f3e349]: © 2026 JGDev. All rights reserved.
+        - navigation "Legal" [ref=f3e350]:
+          - link "Terms & Conditions" [ref=f3e351] [cursor=pointer]:
+            - /url: ./terms.html
+          - link "Privacy Policy" [ref=f3e352] [cursor=pointer]:
+            - /url: ./privacy.html

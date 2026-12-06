@@ -628,6 +628,15 @@ body.site-page {
   letter-spacing: -0.025em;
 }
 
+.project-card .project-status {
+  margin: 0 0 18px;
+  color: var(--blue-dark);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .project-card .space-y-4 {
   margin-bottom: 20px;
 }
@@ -1436,6 +1445,10 @@ body.site-page {
   #services,
   #pricing {
     padding: 64px 0 72px;
+  }
+
+  #services .grid {
+    grid-template-columns: 1fr;
   }
 
   #projects > .section-wrap,

@@ -235,7 +235,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (btnText) btnText.innerText = "Could not send";
       if (formError) {
         const reason = err instanceof Error ? err.message : "An unexpected error occurred.";
-        formError.textContent = `${reason} Please try again or email olajameze.jg@googlemail.com.`;
+        formError.textContent = `${reason} Please try again or email support@jgdev.co.uk.`;
         formError.classList.remove("hidden");
       }
 

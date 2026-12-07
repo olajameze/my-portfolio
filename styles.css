@@ -931,6 +931,7 @@ body.site-page {
 
 #pricing .grid {
   gap: 18px;
+  align-items: start;
 }
 
 #pricing .grid > div {

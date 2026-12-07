@@ -57,6 +57,47 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  const projectList = document.getElementById("project-list");
+  if (projectList) {
+    const projectCards = Array.from(projectList.querySelectorAll(".project-card"));
+    let projectIndex = 0;
+    let projectTimer;
+
+    const scrollToProject = (index) => {
+      const card = projectCards[index];
+      if (!card) return;
+
+      projectList.scrollTo({
+        left: card.offsetLeft - projectList.offsetLeft,
+        behavior: "smooth",
+      });
+    };
+
+    const startProjectCarousel = () => {
+      window.clearInterval(projectTimer);
+      projectTimer = window.setInterval(() => {
+        projectIndex = (projectIndex + 1) % projectCards.length;
+        scrollToProject(projectIndex);
+      }, 5000);
+    };
+
+    projectList.addEventListener("mouseenter", () => window.clearInterval(projectTimer));
+    projectList.addEventListener("mouseleave", startProjectCarousel);
+    projectList.addEventListener("touchstart", () => window.clearInterval(projectTimer), { passive: true });
+    projectList.addEventListener("touchend", startProjectCarousel, { passive: true });
+    projectList.addEventListener("scroll", () => {
+      if (!projectCards.length) return;
+      const nearestIndex = projectCards.reduce((nearest, card, index) => {
+        const cardDistance = Math.abs(card.offsetLeft - projectList.offsetLeft - projectList.scrollLeft);
+        const nearestDistance = Math.abs(projectCards[nearest].offsetLeft - projectList.offsetLeft - projectList.scrollLeft);
+        return cardDistance < nearestDistance ? index : nearest;
+      }, 0);
+      projectIndex = nearestIndex;
+    }, { passive: true });
+
+    startProjectCarousel();
+  }
+
   const modal = document.getElementById("terms-modal");
   const openBtn = document.getElementById("open-terms");
   const closeBtn = document.getElementById("close-terms");
